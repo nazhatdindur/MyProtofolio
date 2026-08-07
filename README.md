@@ -1,4 +1,3 @@
-App URL:
 # 💼 Portfolio Website
 
 A modern, responsive, and professional portfolio website built using **HTML, CSS, JavaScript, Python, and Django**. This project showcases personal information, technical skills, projects, education, certifications, and contact details through a clean and user-friendly interface.
