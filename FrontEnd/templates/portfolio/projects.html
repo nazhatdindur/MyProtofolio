@@ -1,0 +1,49 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Aria Dev</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/portfolio-theme.css' %}">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="/" aria-label="Aria Dev home"><span>&lt;/&gt;</span> aria.dev</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/projects/">Projects</a>
+      <a href="/skills/">Skills</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
+  <section class="section page-hero">
+    <p class="eyebrow">The work</p>
+    <h1 class="page-title">A few things I’ve made.</h1>
+    <p class="page-intro">A mix of full-stack products, data projects, and polished frontend experiences.</p>
+  </section>
+  <section class="section">
+    <div class="project-grid">
+      {% for project in projects %}
+      <article class="project-card">
+        <div class="project-visual">
+          <div class="project-preview" style="background-image: url('{% static project.preview %}')"></div>
+          <span class="project-badge">0{{ forloop.counter }} / {{ project.category }}</span>
+        </div>
+        <div class="project-card-body">
+          <h3>{{ project.title }}</h3>
+          <p>{{ project.summary }}</p>
+          <div class="badges">
+            {% for tech in project.stack %}
+            <span class="badge">{{ tech }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+</body>
+</html>

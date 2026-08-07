@@ -1,0 +1,45 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Aria Dev</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/portfolio-theme.css' %}">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="/" aria-label="Aria Dev home"><span>&lt;/&gt;</span> aria.dev</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/projects/">Projects</a>
+      <a href="/skills/">Skills</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </header>
+  <section class="section page-hero">
+    <p class="eyebrow">My toolkit</p>
+    <h1 class="page-title">Skills that turn ideas into products.</h1>
+    <p class="page-intro">A practical toolkit shaped by building products across the stack.</p>
+    <div class="skills-showcase">
+      {% for skill in skills %}
+      <article class="skill-block">
+        <div class="skill-block-header">
+          <strong>{{ skill.title }}</strong>
+        </div>
+        <div class="skill-block-body">
+          <p>{{ skill.description }}</p>
+          <div class="badges">
+            {% for item in skill.items %}
+            <span class="badge">{{ item }}</span>
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+</body>
+</html>

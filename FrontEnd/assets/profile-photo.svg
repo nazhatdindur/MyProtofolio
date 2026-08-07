@@ -1,0 +1,13 @@
+<svg width="720" height="860" viewBox="0 0 720 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="860" fill="#163450"/>
+  <circle cx="579" cy="139" r="210" fill="#56E8D7" fill-opacity=".2"/>
+  <circle cx="126" cy="702" r="205" fill="#8176FF" fill-opacity=".34"/>
+  <path d="M0 729C130 646 223 635 361 689C505 746 591 671 720 608V860H0V729Z" fill="#0C1929"/>
+  <circle cx="360" cy="313" r="150" fill="#F5C9A9"/>
+  <path d="M208 308C208 184 275 115 363 115C476 115 517 211 510 310C469 256 400 229 329 240C283 247 247 270 208 308Z" fill="#1F283C"/>
+  <path d="M222 520C259 453 301 433 359 433C419 433 466 455 504 520L559 680H161L222 520Z" fill="#56E8D7"/>
+  <path d="M272 361C292 397 320 415 360 415C400 415 430 396 448 361C435 436 404 474 360 474C316 474 284 435 272 361Z" fill="#EAB895"/>
+  <circle cx="306" cy="320" r="10" fill="#142238"/><circle cx="414" cy="320" r="10" fill="#142238"/>
+  <path d="M326 374C348 390 373 390 395 374" stroke="#A65351" stroke-width="8" stroke-linecap="round"/>
+  <text x="360" y="775" fill="#EDF6FF" font-family="Arial, sans-serif" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="4">YOUR PHOTO</text>
+</svg>

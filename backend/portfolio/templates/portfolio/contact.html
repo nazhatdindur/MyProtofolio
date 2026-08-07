@@ -1,0 +1,44 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Aria Dev</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  <link rel="stylesheet" href="{% static 'css/portfolio-theme.css' %}">
+</head>
+<body>
+  <div class="section page-hero">
+    <div class="login-card">
+      <p class="eyebrow">Let’s connect</p>
+      <h1 class="page-title">Have a project in mind?</h1>
+      <p class="page-intro">Send a simple message and I’ll get back to you soon.</p>
+      <form class="manage-form" method="post">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+        <div class="field">
+          <label for="id_name">Name</label>
+          {{ form.name }}
+        </div>
+        <div class="field">
+          <label for="id_email">Email</label>
+          {{ form.email }}
+        </div>
+        <div class="field">
+          <label for="id_subject">Subject</label>
+          {{ form.subject }}
+        </div>
+        <div class="field">
+          <label for="id_message">Message</label>
+          {{ form.message }}
+        </div>
+        <button class="button primary" type="submit">Send message <span>→</span></button>
+      </form>
+      {% if success %}
+      <p class="form-status success">Thanks — your message was received.</p>
+      {% endif %}
+    </div>
+  </div>
+</body>
+</html>
